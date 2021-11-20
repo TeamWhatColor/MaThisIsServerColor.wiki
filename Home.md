@@ -14,8 +14,8 @@
 ### **user** 
 | Method | 기능 | 담당자 | URL  | 완성 |
 | :-----: | :-----:  | :-----:  | :-----:  |:-----:  |
-| POST | [로그인하기](https://github.com/TeamCatchMe/CatchMe-If-You-Server/wiki/%5Blogin%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8) | 최영재 | /user/login |✅|
-
+| GET | [스플래시 뷰]() | 이동근 | /user/:id |❌|
+| POST | [유져 입력 뷰]() | 이동근 | /user|❌|
 
 
 <br>
@@ -23,8 +23,8 @@
 ### **mission** 
 | Method | 기능 | 담당자 | URL  | 완성 |
 | :-----:  |  :-----:  | :-----:  | :-----:  |:-----:  |
-| POST | [이메일 중복 체크]() | 최영재 | /user/emailcheck |✅|
-| POST | [회원가입]() | 최영재 | /user/signup |✅|
+| GET | [메인뷰]() | 최영재 | /main/:id |❌|
+| GET | [미션뷰]() | 최영재 | /mission/:id |❌|
 
 
 <br>
