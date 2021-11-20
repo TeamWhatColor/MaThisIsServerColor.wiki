@@ -5,7 +5,8 @@
 
 <br>
 
-![signup]()
+![닉네임 입력 완료](https://user-images.githubusercontent.com/68222629/142740175-4c37f24b-5967-4021-949d-b3beb37fb7ba.png)
+![팀 배정 완료](https://user-images.githubusercontent.com/68222629/142740181-9ee679f5-495d-4bee-894a-4c0f4017e642.png)
 
 ## 🏹 Request Header
 
