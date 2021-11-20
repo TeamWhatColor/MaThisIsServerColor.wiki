@@ -45,13 +45,23 @@
 
 * 서버 에러
 
- id값이 없을 때
+ 파라미터 값이 없을 때
 ```json
 
 {
     "status": 400,
     "success": false,
     "message": "필요한 값이 없습니다"
+}
+```
+
+해당 id의 user가 존재하지 않을 때
+```json
+
+{
+    "status": 400,
+    "success": false,
+    "message": "존재하지 않는 회원입니다."
 }
 ```
 
