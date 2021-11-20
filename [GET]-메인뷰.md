@@ -26,7 +26,7 @@
 ### 🔵 success 
 
 ```JSON
-{
+
  {
     "status": 200,
     "success": true,
@@ -36,7 +36,7 @@
         "content": "빨강 양말 신기"
     }
 }
-}
+
 ```
 
 
