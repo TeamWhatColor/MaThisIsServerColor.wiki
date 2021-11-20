@@ -46,11 +46,14 @@
 * 서버 에러
 
 - id값이 없을 때
+```json
+
 {
     "status": 400,
     "success": false,
     "message": "필요한 값이 없습니다"
 }
+```
 
 ```json
 {
