@@ -2,6 +2,7 @@
 ## 📍BaseURL: https://asia-northeast3-whatcolor-d1250.cloudfunctions.net/api
 <br>
 
+![2076](https://user-images.githubusercontent.com/49263163/142741937-574073d9-13ea-487c-8ce0-ca3191e99e80.png)
 
 <div align="center"> 
 색깔로 정해지는 N개의 팀! 미션을 통해 컬러 메이트를 찾아라!  <br>
